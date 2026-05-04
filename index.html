@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akademnashr | Kitoblar katalogi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="utility">
+      <span>Nashriyot-matbaa markazi</span>
+      <span>+998 99 433 16 77</span>
+      <span>Dushanba - Juma, 9:00-20:00</span>
+    </div>
+
+    <nav class="navbar" aria-label="Asosiy menyu">
+      <a class="brand" href="#home">
+        <span class="brand-icon">A</span>
+        <span>
+          <strong>Akademnashr</strong>
+          <small>kitoblar katalogi</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menyuni ochish">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#home">Asosiy</a>
+        <a href="#catalog">Kitoblar</a>
+        <a href="#about">Nashriyot</a>
+        <a href="#news">Yangiliklar</a>
+        <a href="#contact">Bog'lanish</a>
+      </div>
+
+      <button class="cart-trigger" type="button">
+        <span>Savat</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="section-kicker">Ma'rifat, ilm va adabiyot</p>
+        <h1>Sifatli kitoblar uchun zamonaviy nashriyot katalogi</h1>
+        <p class="hero-lead">Ilmiy, badiiy, ilmiy-ommabop, bolalar adabiyoti va o'quv qo'llanmalarini qulay ko'rish, saralash va savatga qo'shish uchun tayyor sahifa.</p>
+
+        <form class="hero-search" role="search">
+          <label for="searchInput">Kitob qidirish</label>
+          <div>
+            <input id="searchInput" type="search" placeholder="Nomi, muallifi yoki yo'nalishi">
+            <button type="submit">Izlash</button>
+          </div>
+        </form>
+
+        <div class="hero-metrics" aria-label="Nashriyot raqamlari">
+          <div>
+            <strong>100+</strong>
+            <span>yillik nomdagi kitob</span>
+          </div>
+          <div>
+            <strong>1.2M</strong>
+            <span>taxminiy yillik adad</span>
+          </div>
+          <div>
+            <strong>2004</strong>
+            <span>asos solingan yil</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="akademnashr-hero.png" alt="Akademnashr kitoblar vitrini">
+        <div class="media-badge">
+          <span>Yangi nashrlar</span>
+          <strong>Har hafta yangilanadi</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-shell" id="catalog">
+      <aside class="filters" aria-label="Katalog filtrlari">
+        <div class="filter-title">
+          <span>Kategoriyalar</span>
+          <button type="button" id="clearFilters">Tozalash</button>
+        </div>
+        <button class="filter active" type="button" data-filter="all">Barchasi</button>
+        <button class="filter" type="button" data-filter="ilmiy">Ilmiy</button>
+        <button class="filter" type="button" data-filter="badiiy">Badiiy</button>
+        <button class="filter" type="button" data-filter="ommabop">Ilmiy-ommabop</button>
+        <button class="filter" type="button" data-filter="bolalar">Bolalar adabiyoti</button>
+        <button class="filter" type="button" data-filter="tarix">Tarixiy</button>
+
+        <div class="delivery-panel">
+          <strong>Buyurtma</strong>
+          <p>Toshkent bo'ylab tez yetkazish, hududlarga pochta orqali yuborish.</p>
+        </div>
+      </aside>
+
+      <section class="catalog">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Katalog</p>
+            <h2>Tanlangan kitoblar</h2>
+          </div>
+          <span id="resultCount">8 ta kitob</span>
+        </div>
+
+        <div class="book-grid" id="bookGrid">
+          <article class="book-card" data-category="ilmiy" data-title="Til va tafakkur" data-author="Akademik to'plam" data-price="48000">
+            <div class="cover cover-green">
+              <span>Ilmiy</span>
+              <strong>Til va tafakkur</strong>
+            </div>
+            <div class="book-info">
+              <p>Akademik to'plam</p>
+              <h3>Til va tafakkur</h3>
+              <span>Ilmiy maqolalar va tahlillar</span>
+            </div>
+            <div class="book-actions">
+              <strong>48 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="badiiy" data-title="Ko'z yumib ko'rganlarim" data-author="Eshqobil Shukur" data-price="55000">
+            <div class="cover cover-red">
+              <span>Badiiy</span>
+              <strong>Ko'z yumib ko'rganlarim</strong>
+            </div>
+            <div class="book-info">
+              <p>Eshqobil Shukur</p>
+              <h3>Ko'z yumib ko'rganlarim</h3>
+              <span>Zamonaviy o'zbek adabiyoti</span>
+            </div>
+            <div class="book-actions">
+              <strong>55 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="tarix" data-title="Alisher Navoiy" data-author="Shuhrat Sirojiddinov" data-price="72000">
+            <div class="cover cover-gold">
+              <span>Tarixiy</span>
+              <strong>Alisher Navoiy</strong>
+            </div>
+            <div class="book-info">
+              <p>Shuhrat Sirojiddinov</p>
+              <h3>Alisher Navoiy</h3>
+              <span>Manbalar va matnshunoslik</span>
+            </div>
+            <div class="book-actions">
+              <strong>72 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="bolalar" data-title="Quvnoq bilimlar" data-author="Bolalar tahririyati" data-price="39000">
+            <div class="cover cover-blue">
+              <span>Bolalar</span>
+              <strong>Quvnoq bilimlar</strong>
+            </div>
+            <div class="book-info">
+              <p>Bolalar tahririyati</p>
+              <h3>Quvnoq bilimlar</h3>
+              <span>Rangli bilimlar kitobi</span>
+            </div>
+            <div class="book-actions">
+              <strong>39 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="ommabop" data-title="Oila va tarbiya" data-author="Ma'rifiy nashr" data-price="44000">
+            <div class="cover cover-dark">
+              <span>Ilmiy-ommabop</span>
+              <strong>Oila va tarbiya</strong>
+            </div>
+            <div class="book-info">
+              <p>Ma'rifiy nashr</p>
+              <h3>Oila va tarbiya</h3>
+              <span>Hayotiy maslahatlar to'plami</span>
+            </div>
+            <div class="book-actions">
+              <strong>44 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="ilmiy" data-title="Matnshunoslik asoslari" data-author="Ilmiy kengash" data-price="68000">
+            <div class="cover cover-green">
+              <span>Ilmiy</span>
+              <strong>Matnshunoslik asoslari</strong>
+            </div>
+            <div class="book-info">
+              <p>Ilmiy kengash</p>
+              <h3>Matnshunoslik asoslari</h3>
+              <span>Talabalar uchun qo'llanma</span>
+            </div>
+            <div class="book-actions">
+              <strong>68 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="badiiy" data-title="Yulduzli tunlar" data-author="Pirimqul Qodirov" data-price="59000">
+            <div class="cover cover-red">
+              <span>Badiiy</span>
+              <strong>Yulduzli tunlar</strong>
+            </div>
+            <div class="book-info">
+              <p>Pirimqul Qodirov</p>
+              <h3>Yulduzli tunlar</h3>
+              <span>Tarixiy-badiiy roman</span>
+            </div>
+            <div class="book-actions">
+              <strong>59 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="tarix" data-title="Buyuk siymolar" data-author="Tarixiy to'plam" data-price="62000">
+            <div class="cover cover-gold">
+              <span>Tarixiy</span>
+              <strong>Buyuk siymolar</strong>
+            </div>
+            <div class="book-info">
+              <p>Tarixiy to'plam</p>
+              <h3>Buyuk siymolar</h3>
+              <span>Ajdodlar merosi haqida</span>
+            </div>
+            <div class="book-actions">
+              <strong>62 000 UZS</strong>
+              <button type="button" class="add-cart">Qo'shish</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="section-kicker">Nashriyot haqida</p>
+        <h2>Kitobning mazmuni, sifati va kitobxon tajribasi bir joyda</h2>
+        <p>Akademnashr 2004-yildan beri ilmiy, ma'rifiy, badiiy, huquqiy va bolalar adabiyoti yo'nalishlarida faoliyat yuritadigan nashriyot sifatida tanilgan. Ushbu maket nashriyot saytini tartibli katalog va zamonaviy onlayn do'kon shaklida ko'rsatadi.</p>
+      </div>
+      <div class="about-list">
+        <article>
+          <span>01</span>
+          <strong>Nashr sifati</strong>
+          <p>Kitob kartalari, narx, muallif, yo'nalish va tezkor harakatlar aniq ajratilgan.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <strong>Qulay katalog</strong>
+          <p>Qidiruv, kategoriya filtri va savat oddiy JavaScript orqali ishlaydi.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>Mobil moslashuv</strong>
+          <p>Sahifa telefon, planshet va desktop ekranlarda tartibli ko'rinadi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="news" id="news">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Yangiliklar</p>
+          <h2>O'qishda davom eting</h2>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article>
+          <span>Ko'rgazma</span>
+          <h3>Kitobxonlar uchrashuvi va yangi nashrlar taqdimoti</h3>
+          <p>Yangi kitoblar, mualliflar bilan suhbat va maxsus chegirmalar.</p>
+        </article>
+        <article>
+          <span>Nashr</span>
+          <h3>Ilmiy-ommabop turkumga yangi kitoblar qo'shildi</h3>
+          <p>Oila, tarbiya, tarix va tafakkur mavzularidagi tanlangan nashrlar.</p>
+        </article>
+        <article>
+          <span>Xizmat</span>
+          <h3>Buyurtmalarni tezroq rasmiylashtirish imkoniyati</h3>
+          <p>Savatga qo'shing, kerakli kitoblarni saralang va aloqa orqali buyurtma bering.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savat paneli">
+    <div class="drawer-head">
+      <strong>Savat</strong>
+      <button type="button" id="closeCart" aria-label="Savatni yopish">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Hozircha savat bo'sh.</p>
+    </div>
+    <div class="cart-total">
+      <span>Jami</span>
+      <strong id="cartTotal">0 UZS</strong>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer" id="contact">
+    <div>
+      <a class="brand" href="#home">
+        <span class="brand-icon">A</span>
+        <span>
+          <strong>Akademnashr</strong>
+          <small>nashriyot-matbaa markazi</small>
+        </span>
+      </a>
+      <p>Toshkent shahri, Chilonzor tumani, So'galli ota ko'chasi 5-uy</p>
+    </div>
+    <div>
+      <h2>Aloqa</h2>
+      <p>+998 99 433 16 77</p>
+      <p>info@akademnashr.uz</p>
+    </div>
+    <div>
+      <h2>Bo'limlar</h2>
+      <a href="#catalog">Kitoblar</a>
+      <a href="#about">Nashriyot</a>
+      <a href="#news">Yangiliklar</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
